@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="lp1" class="com.spring.springapp02.Laptop">
+    <property name="model" value="g32"></property>
+    <property name="brand" value="HP"></property>
+     <property name="color" value="silver"></property>
+    <property name="price" value="40000"></property>
+    </bean>
+
+</beans>
